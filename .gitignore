@@ -1,0 +1,12 @@
+node_modules/
+.env
+uploads/photos/*
+uploads/documents/*
+uploads/receipts/*
+uploads/qrcodes/*
+!uploads/photos/.gitkeep
+!uploads/documents/.gitkeep
+!uploads/receipts/.gitkeep
+!uploads/qrcodes/.gitkeep
+*.log
+.DS_Store
